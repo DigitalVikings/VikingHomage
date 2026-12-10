@@ -1,0 +1,1090 @@
+# VikingHomage Divine Offerings Whitelist (Meadows -> Ashlands)
+# Every entry specifies all 5 deities on the 0 / 0.5 / 1 / 1.5 / 2 scale (0 = rejected).
+# - Odin: Curiosities & trophies (dislikes common things & simple food)
+# - Thor: Industrial items, coal, ingots & simple cooked meat (dislikes curiosities & fancy meals)
+# - Tyr: Weapons, equipment & warrior trophies (accepts simple meat, dislikes fancy food)
+# - Heimdall: Crafted food, light items, ocean drops & treasures (dislikes heavy/industrial & undead)
+# - Freya: Flowers, berries, mushrooms, honey & simple nature (dislikes weapons, metals, treasures & trophies)
+
+# --- Meadows ---
+Dandelion:
+  baseValue: 2
+  affinities:
+    Odin: 0
+    Thor: 0
+    Tyr: 0
+    Heimdall: 1.5
+    Tyr: 0
+    Freya: 2
+Mushroom:
+  baseValue: 2
+  affinities:
+    Odin: 0
+    Thor: 0
+    Tyr: 0
+    Heimdall: 1.5
+    Freya: 2
+Raspberry:
+  baseValue: 2
+  affinities:
+    Odin: 0
+    Thor: 0
+    Tyr: 0
+    Heimdall: 1.5
+    Freya: 2
+Feathers:
+  baseValue: 3
+  affinities:
+    Odin: 1.5
+    Thor: 0
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1.5
+Honey:
+  baseValue: 3
+  affinities:
+    Odin: 0
+    Thor: 0
+    Tyr: 0
+    Heimdall: 1.5
+    Freya: 2
+CookedMeat:
+  baseValue: 4
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 1
+    Heimdall: 1
+    Freya: 0.5
+CookedDeerMeat:
+  baseValue: 5
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 1
+    Heimdall: 1
+    Freya: 0.5
+NeckTailGrilled:
+  baseValue: 4
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 1
+    Heimdall: 1
+    Freya: 0.5
+SpearFlint:
+  baseValue: 10
+  affinities:
+    Odin: 1.5
+    Thor: 0.5
+    Tyr: 2
+    Heimdall: 1.5
+    Freya: 0
+AxeFlint:
+  baseValue: 10
+  affinities:
+    Odin: 0.5
+    Thor: 1.5
+    Tyr: 2
+    Heimdall: 0
+    Freya: 0
+ShieldWood:
+  baseValue: 10
+  affinities:
+    Odin: 0
+    Thor: 0.5
+    Tyr: 2
+    Heimdall: 2
+    Freya: 0
+TrophyBoar:
+  baseValue: 10
+  affinities:
+    Odin: 2
+    Thor: 1
+    Tyr: 1.5
+    Heimdall: 1
+    Freya: 0
+TrophyDeer:
+  baseValue: 12
+  affinities:
+    Odin: 2
+    Thor: 0.5
+    Tyr: 0.5
+    Heimdall: 1.5
+    Freya: 0
+TrophyNeck:
+  baseValue: 10
+  affinities:
+    Odin: 2
+    Thor: 0.5
+    Tyr: 1
+    Heimdall: 1
+    Freya: 0
+TrophyEikthyr:
+  baseValue: 22
+  affinities:
+    Odin: 2
+    Thor: 1.5
+    Tyr: 1.5
+    Heimdall: 1.5
+    Freya: 0
+
+# --- Black Forest ---
+Blueberries:
+  baseValue: 2
+  affinities:
+    Odin: 0
+    Thor: 0
+    Tyr: 0
+    Heimdall: 1.5
+    Freya: 2
+Thistle:
+  baseValue: 3
+  affinities:
+    Odin: 0.5
+    Thor: 0
+    Tyr: 0
+    Heimdall: 1.5
+    Freya: 2
+MushroomYellow:
+  baseValue: 3
+  affinities:
+    Odin: 0.5
+    Thor: 0
+    Tyr: 0
+    Heimdall: 1.5
+    Freya: 2
+GreydwarfEye:
+  baseValue: 4
+  affinities:
+    Odin: 2
+    Thor: 0
+    Tyr: 0.5
+    Heimdall: 0.5
+    Freya: 0
+Coins:
+  baseValue: 0.5
+  affinities:
+    Odin: 1
+    Thor: 0.5
+    Tyr: 0.5
+    Heimdall: 1.5
+    Freya: 0
+Amber:
+  baseValue: 8
+  affinities:
+    Odin: 1.5
+    Thor: 0.5
+    Tyr: 0.5
+    Heimdall: 2
+    Freya: 0
+AmberPearl:
+  baseValue: 10
+  affinities:
+    Odin: 1.5
+    Thor: 0.5
+    Tyr: 0.5
+    Heimdall: 2
+    Freya: 0
+Ruby:
+  baseValue: 14
+  affinities:
+    Odin: 1.5
+    Thor: 0.5
+    Tyr: 0.5
+    Heimdall: 2
+    Freya: 0
+QueensJam:
+  baseValue: 6
+  affinities:
+    Odin: 0
+    Thor: 0
+    Tyr: 0
+    Heimdall: 2
+    Freya: 2
+CarrotSoup:
+  baseValue: 7
+  affinities:
+    Odin: 0
+    Thor: 0
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1.5
+DeerStew:
+  baseValue: 8
+  affinities:
+    Odin: 0
+    Thor: 0.5
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1
+MinceMeatSauce:
+  baseValue: 8
+  affinities:
+    Odin: 0
+    Thor: 0.5
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1
+MeadHealthMinor:
+  baseValue: 9
+  affinities:
+    Odin: 1
+    Thor: 1
+    Tyr: 1
+    Heimdall: 1.5
+    Freya: 1.5
+MeadStaminaMinor:
+  baseValue: 9
+  affinities:
+    Odin: 1
+    Thor: 1
+    Tyr: 1
+    Heimdall: 2
+    Freya: 1.5
+SurtlingCore:
+  baseValue: 10
+  affinities:
+    Odin: 2
+    Thor: 0
+    Tyr: 0.5
+    Heimdall: 0.5
+    Freya: 0
+Coal:
+  baseValue: 1.5
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 0.5
+    Heimdall: 0
+    Freya: 0
+Copper:
+  baseValue: 6
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 1
+    Heimdall: 0
+    Freya: 0
+Tin:
+  baseValue: 6
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 1
+    Heimdall: 0
+    Freya: 0
+Bronze:
+  baseValue: 12
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 1.5
+    Heimdall: 0
+    Freya: 0
+SwordBronze:
+  baseValue: 20
+  affinities:
+    Odin: 0.5
+    Thor: 1.5
+    Tyr: 2
+    Heimdall: 0
+    Freya: 0
+AxeBronze:
+  baseValue: 20
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 2
+    Heimdall: 0
+    Freya: 0
+MaceBronze:
+  baseValue: 20
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 2
+    Heimdall: 0
+    Freya: 0
+SpearBronze:
+  baseValue: 18
+  affinities:
+    Odin: 1.5
+    Thor: 0.5
+    Tyr: 2
+    Heimdall: 1.5
+    Freya: 0
+ShieldBronzeBuckler:
+  baseValue: 18
+  affinities:
+    Odin: 0
+    Thor: 0.5
+    Tyr: 2
+    Heimdall: 2
+    Freya: 0
+TrophyGreydwarf:
+  baseValue: 10
+  affinities:
+    Odin: 2
+    Thor: 0.5
+    Tyr: 1
+    Heimdall: 0.5
+    Freya: 0
+TrophySkeleton:
+  baseValue: 10
+  affinities:
+    Odin: 2
+    Thor: 0.5
+    Tyr: 1.5
+    Heimdall: 0
+    Freya: 0
+TrophyTroll:
+  baseValue: 22
+  affinities:
+    Odin: 2
+    Thor: 1.5
+    Tyr: 1.5
+    Heimdall: 0.5
+    Freya: 0
+TrophyTheElder:
+  baseValue: 28
+  affinities:
+    Odin: 2
+    Thor: 1.5
+    Tyr: 1
+    Heimdall: 0.5
+    Freya: 0
+
+# --- Ocean ---
+FishCooked:
+  baseValue: 6
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 0.5
+    Heimdall: 2
+    Freya: 1.5
+SerpentMeatCooked:
+  baseValue: 14
+  affinities:
+    Odin: 0.5
+    Thor: 2
+    Tyr: 1
+    Heimdall: 2
+    Freya: 0.5
+Chitin:
+  baseValue: 10
+  affinities:
+    Odin: 1.5
+    Thor: 0
+    Tyr: 0.5
+    Heimdall: 2
+    Freya: 0
+SerpentScale:
+  baseValue: 14
+  affinities:
+    Odin: 1.5
+    Thor: 0.5
+    Tyr: 1
+    Heimdall: 2
+    Freya: 0
+TrophySerpent:
+  baseValue: 26
+  affinities:
+    Odin: 2
+    Thor: 1.5
+    Tyr: 1.5
+    Heimdall: 2
+    Freya: 0
+
+# --- Swamp ---
+Guck:
+  baseValue: 6
+  affinities:
+    Odin: 2
+    Thor: 0
+    Tyr: 0
+    Heimdall: 0.5
+    Freya: 0
+Bloodbag:
+  baseValue: 6
+  affinities:
+    Odin: 2
+    Thor: 0
+    Tyr: 0.5
+    Heimdall: 0
+    Freya: 0
+Sausages:
+  baseValue: 10
+  affinities:
+    Odin: 0
+    Thor: 0.5
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1
+TurnipStew:
+  baseValue: 10
+  affinities:
+    Odin: 0
+    Thor: 0
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1.5
+BlackSoup:
+  baseValue: 10
+  affinities:
+    Odin: 1
+    Thor: 0
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1
+MeadPoisonResist:
+  baseValue: 11
+  affinities:
+    Odin: 1.5
+    Thor: 1
+    Tyr: 1
+    Heimdall: 1.5
+    Freya: 1.5
+MeadHealthMedium:
+  baseValue: 12
+  affinities:
+    Odin: 1
+    Thor: 1
+    Tyr: 1
+    Heimdall: 1.5
+    Freya: 1.5
+Iron:
+  baseValue: 14
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 1.5
+    Heimdall: 0
+    Freya: 0
+Chain:
+  baseValue: 14
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 1.5
+    Heimdall: 0
+    Freya: 0
+SwordIron:
+  baseValue: 24
+  affinities:
+    Odin: 0.5
+    Thor: 1.5
+    Tyr: 2
+    Heimdall: 0
+    Freya: 0
+AxeIron:
+  baseValue: 24
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 2
+    Heimdall: 0
+    Freya: 0
+MaceIron:
+  baseValue: 24
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 2
+    Heimdall: 0
+    Freya: 0
+ShieldBanded:
+  baseValue: 22
+  affinities:
+    Odin: 0
+    Thor: 0.5
+    Tyr: 2
+    Heimdall: 2
+    Freya: 0
+TrophyDraugr:
+  baseValue: 14
+  affinities:
+    Odin: 2
+    Thor: 0.5
+    Tyr: 2
+    Heimdall: 0
+    Freya: 0
+TrophyLeech:
+  baseValue: 12
+  affinities:
+    Odin: 2
+    Thor: 0
+    Tyr: 1
+    Heimdall: 0.5
+    Freya: 0
+TrophyAbomination:
+  baseValue: 24
+  affinities:
+    Odin: 2
+    Thor: 1.5
+    Tyr: 1.5
+    Heimdall: 0
+    Freya: 0
+TrophyBonemass:
+  baseValue: 32
+  affinities:
+    Odin: 2
+    Thor: 1.5
+    Tyr: 2
+    Heimdall: 0
+    Freya: 0
+
+# --- Mountain ---
+SilverNecklace:
+  baseValue: 18
+  affinities:
+    Odin: 1.5
+    Thor: 0.5
+    Tyr: 0.5
+    Heimdall: 2
+    Freya: 0
+Crystal:
+  baseValue: 12
+  affinities:
+    Odin: 2
+    Thor: 0
+    Tyr: 0.5
+    Heimdall: 1.5
+    Freya: 1.5
+FreezeGland:
+  baseValue: 12
+  affinities:
+    Odin: 2
+    Thor: 0
+    Tyr: 0.5
+    Heimdall: 0.5
+    Freya: 0
+WolfFang:
+  baseValue: 10
+  affinities:
+    Odin: 1.5
+    Thor: 0
+    Tyr: 1.5
+    Heimdall: 0.5
+    Freya: 0
+CookedWolfMeat:
+  baseValue: 10
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 1
+    Heimdall: 1
+    Freya: 0.5
+WolfSkewer:
+  baseValue: 12
+  affinities:
+    Odin: 0
+    Thor: 0.5
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1
+OnionSoup:
+  baseValue: 11
+  affinities:
+    Odin: 0
+    Thor: 0
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1.5
+Eyescream:
+  baseValue: 12
+  affinities:
+    Odin: 1.5
+    Thor: 0
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1
+MeadFrostResist:
+  baseValue: 12
+  affinities:
+    Odin: 1.5
+    Thor: 1
+    Tyr: 1
+    Heimdall: 1.5
+    Freya: 1.5
+Silver:
+  baseValue: 16
+  affinities:
+    Odin: 1
+    Thor: 1
+    Tyr: 1
+    Heimdall: 2
+    Freya: 0
+SwordSilver:
+  baseValue: 28
+  affinities:
+    Odin: 1
+    Thor: 1
+    Tyr: 2
+    Heimdall: 1.5
+    Freya: 0
+ShieldSilver:
+  baseValue: 26
+  affinities:
+    Odin: 0.5
+    Thor: 0.5
+    Tyr: 2
+    Heimdall: 2
+    Freya: 0
+TrophyWolf:
+  baseValue: 14
+  affinities:
+    Odin: 2
+    Thor: 0.5
+    Tyr: 2
+    Heimdall: 1
+    Freya: 0
+TrophyFenring:
+  baseValue: 20
+  affinities:
+    Odin: 2
+    Thor: 0.5
+    Tyr: 1.5
+    Heimdall: 1.5
+    Freya: 0
+TrophySGolem:
+  baseValue: 24
+  affinities:
+    Odin: 2
+    Thor: 1.5
+    Tyr: 1.5
+    Heimdall: 0.5
+    Freya: 0
+TrophyDragonQueen:
+  baseValue: 36
+  affinities:
+    Odin: 2
+    Thor: 1.5
+    Tyr: 1.5
+    Heimdall: 1
+    Freya: 0
+
+# --- Plains ---
+Cloudberry:
+  baseValue: 4
+  affinities:
+    Odin: 0
+    Thor: 0
+    Tyr: 0
+    Heimdall: 1.5
+    Freya: 2
+Thunderstone:
+  baseValue: 16
+  affinities:
+    Odin: 1
+    Thor: 2
+    Tyr: 1
+    Heimdall: 0.5
+    Freya: 0
+Needle:
+  baseValue: 10
+  affinities:
+    Odin: 1.5
+    Thor: 0
+    Tyr: 1.5
+    Heimdall: 0.5
+    Freya: 0
+Bread:
+  baseValue: 12
+  affinities:
+    Odin: 0
+    Thor: 0
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1.5
+CookedLoxMeat:
+  baseValue: 14
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 1
+    Heimdall: 1
+    Freya: 0.5
+LoxPie:
+  baseValue: 16
+  affinities:
+    Odin: 0
+    Thor: 0.5
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1
+FishWraps:
+  baseValue: 14
+  affinities:
+    Odin: 0
+    Thor: 0
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1.5
+BloodPudding:
+  baseValue: 15
+  affinities:
+    Odin: 1
+    Thor: 0
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1
+MeadStaminaMedium:
+  baseValue: 14
+  affinities:
+    Odin: 1
+    Thor: 1
+    Tyr: 1
+    Heimdall: 2
+    Freya: 1.5
+MeadFireResist:
+  baseValue: 14
+  affinities:
+    Odin: 1.5
+    Thor: 1.5
+    Tyr: 1
+    Heimdall: 1.5
+    Freya: 1.5
+BlackMetal:
+  baseValue: 18
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 1.5
+    Heimdall: 0
+    Freya: 0
+SwordBlackmetal:
+  baseValue: 32
+  affinities:
+    Odin: 0.5
+    Thor: 1.5
+    Tyr: 2
+    Heimdall: 0
+    Freya: 0
+AxeBlackMetal:
+  baseValue: 32
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 2
+    Heimdall: 0
+    Freya: 0
+ShieldBlackmetal:
+  baseValue: 30
+  affinities:
+    Odin: 0
+    Thor: 0.5
+    Tyr: 2
+    Heimdall: 2
+    Freya: 0
+TrophyFuling:
+  baseValue: 16
+  affinities:
+    Odin: 2
+    Thor: 1
+    Tyr: 2
+    Heimdall: 0.5
+    Freya: 0
+TrophyLox:
+  baseValue: 22
+  affinities:
+    Odin: 2
+    Thor: 1.5
+    Tyr: 1.5
+    Heimdall: 1
+    Freya: 0
+TrophyGoblinKing:
+  baseValue: 40
+  affinities:
+    Odin: 2
+    Thor: 1.5
+    Tyr: 2
+    Heimdall: 0.5
+    Freya: 0
+
+# --- Mistlands ---
+RoyalJelly:
+  baseValue: 10
+  affinities:
+    Odin: 0.5
+    Thor: 0
+    Tyr: 0
+    Heimdall: 1.5
+    Freya: 2
+Eitr:
+  baseValue: 18
+  affinities:
+    Odin: 2
+    Thor: 0
+    Tyr: 0.5
+    Heimdall: 1
+    Freya: 0
+BlackCore:
+  baseValue: 22
+  affinities:
+    Odin: 2
+    Thor: 0
+    Tyr: 0.5
+    Heimdall: 0.5
+    Freya: 0
+Carapace:
+  baseValue: 16
+  affinities:
+    Odin: 1
+    Thor: 0.5
+    Tyr: 1.5
+    Heimdall: 2
+    Freya: 0
+MisthareSupreme:
+  baseValue: 16
+  affinities:
+    Odin: 0
+    Thor: 0.5
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1
+MeatPlatter:
+  baseValue: 18
+  affinities:
+    Odin: 0
+    Thor: 0.5
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1
+Salad:
+  baseValue: 14
+  affinities:
+    Odin: 0
+    Thor: 0
+    Tyr: 0
+    Heimdall: 2
+    Freya: 2
+HoneyGlazedChicken:
+  baseValue: 18
+  affinities:
+    Odin: 0
+    Thor: 0.5
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1.5
+MeadHealthMajor:
+  baseValue: 16
+  affinities:
+    Odin: 1
+    Thor: 1
+    Tyr: 1
+    Heimdall: 1.5
+    Freya: 1.5
+MeadEitrMinor:
+  baseValue: 16
+  affinities:
+    Odin: 2
+    Thor: 0.5
+    Tyr: 0.5
+    Heimdall: 1.5
+    Freya: 1
+SwordMistwalker:
+  baseValue: 34
+  affinities:
+    Odin: 1.5
+    Thor: 1
+    Tyr: 2
+    Heimdall: 1.5
+    Freya: 0
+TrophySeeker:
+  baseValue: 18
+  affinities:
+    Odin: 2
+    Thor: 0.5
+    Tyr: 2
+    Heimdall: 1
+    Freya: 0
+TrophyGjall:
+  baseValue: 24
+  affinities:
+    Odin: 2
+    Thor: 1.5
+    Tyr: 1.5
+    Heimdall: 1
+    Freya: 0
+TrophySeekerQueen:
+  baseValue: 45
+  affinities:
+    Odin: 2
+    Thor: 1.5
+    Tyr: 2
+    Heimdall: 1
+    Freya: 0
+
+# --- Ashlands ---
+Vineberry:
+  baseValue: 8
+  affinities:
+    Odin: 0
+    Thor: 0
+    Tyr: 0
+    Heimdall: 1.5
+    Freya: 2
+FlametalNew:
+  baseValue: 24
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 1.5
+    Heimdall: 0
+    Freya: 0
+FierySvinstew:
+  baseValue: 20
+  affinities:
+    Odin: 0
+    Thor: 0.5
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1
+PiquantPie:
+  baseValue: 20
+  affinities:
+    Odin: 0
+    Thor: 0.5
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1
+ScorchedMedley:
+  baseValue: 18
+  affinities:
+    Odin: 0
+    Thor: 0
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1.5
+MeadStaminaLingering:
+  baseValue: 18
+  affinities:
+    Odin: 1
+    Thor: 1
+    Tyr: 1
+    Heimdall: 2
+    Freya: 1.5
+SwordNiedhogg:
+  baseValue: 36
+  affinities:
+    Odin: 1
+    Thor: 1.5
+    Tyr: 2
+    Heimdall: 0.5
+    Freya: 0
+AxeBerzerkr:
+  baseValue: 36
+  affinities:
+    Odin: 0
+    Thor: 2
+    Tyr: 2
+    Heimdall: 0
+    Freya: 0
+TrophyCharredMelee:
+  baseValue: 20
+  affinities:
+    Odin: 2
+    Thor: 0.5
+    Tyr: 2
+    Heimdall: 0
+    Freya: 0
+TrophyFallenValkyrie:
+  baseValue: 26
+  affinities:
+    Odin: 2
+    Thor: 1
+    Tyr: 2
+    Heimdall: 1.5
+    Freya: 0
+TrophyFader:
+  baseValue: 50
+  affinities:
+    Odin: 2
+    Thor: 1.5
+    Tyr: 2
+    Heimdall: 1
+    Freya: 0
+
+# --- Deep North ---
+SpiceDeepNorth:
+  baseValue: 12
+  affinities:
+    Odin: 0.5
+    Thor: 0
+    Tyr: 0
+    Heimdall: 1.5
+    Freya: 2
+FrostCore:
+  baseValue: 24
+  affinities:
+    Odin: 2
+    Thor: 0
+    Tyr: 0.5
+    Heimdall: 1
+    Freya: 0
+FeastDeepNorth_Material:
+  baseValue: 24
+  affinities:
+    Odin: 0
+    Thor: 0.5
+    Tyr: 0
+    Heimdall: 2
+    Freya: 1.5
+ArmorDeepNorthHeavyChest:
+  baseValue: 38
+  affinities:
+    Odin: 0.5
+    Thor: 1.5
+    Tyr: 2
+    Heimdall: 0
+    Freya: 0
+ArmorDeepNorthMediumChest:
+  baseValue: 36
+  affinities:
+    Odin: 0.5
+    Thor: 1
+    Tyr: 2
+    Heimdall: 1.5
+    Freya: 0
+ArmorDeepNorthMageChest:
+  baseValue: 36
+  affinities:
+    Odin: 2
+    Thor: 0
+    Tyr: 0.5
+    Heimdall: 1.5
+    Freya: 0
+CapeDeepNorth:
+  baseValue: 28
+  affinities:
+    Odin: 1
+    Thor: 0.5
+    Tyr: 1
+    Heimdall: 2
+    Freya: 1
+TrophyBlob_Frost:
+  baseValue: 22
+  affinities:
+    Odin: 2
+    Thor: 0.5
+    Tyr: 1
+    Heimdall: 0.5
+    Freya: 0
+TrophyFrostTroll:
+  baseValue: 28
+  affinities:
+    Odin: 2
+    Thor: 1.5
+    Tyr: 1.5
+    Heimdall: 0.5
+    Freya: 0
+TrophyFrozenKing:
+  baseValue: 55
+  affinities:
+    Odin: 2
+    Thor: 1.5
+    Tyr: 2
+    Heimdall: 1
+    Freya: 0

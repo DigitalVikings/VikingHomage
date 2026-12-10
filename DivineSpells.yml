@@ -1,0 +1,167 @@
+# VikingHomage Divine Spells Configuration (27 Spells)
+# Controls favor costs, boss progression gates, durations, ranges, and spell numbers.
+# required_boss: none | defeated_eikthyr | defeated_gdking | defeated_bonemass | defeated_dragon | defeated_goblinking | defeated_queen | defeated_fader | defeated_frozenking
+
+# --- Odin (5) ---
+odin_ravens_eye:
+  favor_cost: 5
+  required_boss: defeated_eikthyr
+  duration_seconds: 180
+  range: 300
+
+odin_shroud:
+  favor_cost: 20
+  required_boss: defeated_gdking
+  duration_seconds: 600
+
+odin_ravens_wings:
+  favor_cost: 15
+  required_boss: defeated_bonemass
+  duration_seconds: 600
+
+odin_daybreak:
+  favor_cost: 10
+  required_boss: defeated_dragon
+
+odin_fortune:
+  favor_cost: 16
+  required_boss: defeated_goblinking
+  duration_seconds: 600
+  yield_bonus_percent: 25
+
+# --- Thor (6) ---
+thor_erosion:
+  favor_cost: 12
+  required_boss: defeated_eikthyr
+  radius: 8
+  steps: 6
+
+thor_forgefire:
+  favor_cost: 10
+  required_boss: defeated_gdking
+  duration_seconds: 600
+  radius: 20
+  speed_multiplier: 3.0
+
+thor_earthshatter:
+  favor_cost: 20
+  required_boss: defeated_bonemass
+  radius: 10
+  damage: 120
+
+thor_reforge:
+  favor_cost: 16
+  required_boss: defeated_dragon
+
+thor_stormcaller:
+  favor_cost: 15
+  required_boss: defeated_goblinking
+  duration_seconds: 300
+
+thor_chain_lightning:
+  favor_cost: 18
+  required_boss: defeated_queen
+  duration_seconds: 600
+  damage: 80
+  range: 24
+  bounce_range: 10
+  bounces: 8
+
+# --- Tyr (5) ---
+tyr_shockwave:
+  favor_cost: 6
+  required_boss: defeated_eikthyr
+  duration_seconds: 600
+  damage: 30
+  radius: 7.5
+  stagger_multiplier: 4
+  push_force: 12
+
+tyr_dread:
+  favor_cost: 8
+  required_boss: defeated_gdking
+  radius: 14
+  duration_seconds: 14
+
+tyr_steel_skin:
+  favor_cost: 14
+  required_boss: defeated_bonemass
+  duration_seconds: 600
+  physical_damage_multiplier: 0.75
+
+tyr_berserk:
+  favor_cost: 10
+  required_boss: defeated_dragon
+  duration_seconds: 60
+  attack_speed_bonus_percent: 25
+  melee_damage_bonus_percent: 25
+
+tyr_flameblade:
+  favor_cost: 18
+  required_boss: defeated_goblinking
+  duration_seconds: 600
+  fire_damage: 25
+
+# --- Heimdall (5) ---
+heimdall_feather_step:
+  favor_cost: 8
+  required_boss: defeated_eikthyr
+  duration_seconds: 600
+  speed_bonus_percent: 25
+
+heimdall_water_walk:
+  favor_cost: 10
+  required_boss: defeated_gdking
+  duration_seconds: 300
+
+heimdall_vigil:
+  favor_cost: 12
+  required_boss: defeated_bonemass
+  duration_seconds: 600
+  range: 90
+
+heimdall_bifrost_arrow:
+  favor_cost: 12
+  required_boss: defeated_dragon
+  duration_seconds: 60
+
+heimdall_recall:
+  favor_cost: 28
+  required_boss: defeated_goblinking
+  allow_metals: false
+
+# --- Freya (6) ---
+freya_sanctuary:
+  favor_cost: 15
+  required_boss: defeated_eikthyr
+  duration_seconds: 600
+
+freya_green_thumb:
+  favor_cost: 10
+  required_boss: defeated_gdking
+  duration_seconds: 600
+  remaining_time_reduction_percent: 60
+
+freya_regrowth:
+  favor_cost: 14
+  required_boss: defeated_bonemass
+  duration_seconds: 600
+  heal_percent: 40
+
+freya_kinship:
+  favor_cost: 10
+  required_boss: defeated_dragon
+  duration_seconds: 120
+
+freya_golden_harvest:
+  favor_cost: 12
+  required_boss: defeated_goblinking
+  duration_seconds: 60
+  radius: 6
+
+freya_lifespark:
+  favor_cost: 20
+  required_boss: defeated_queen
+  duration_seconds: 600
+  heal_percent: 50
+  radius: 10

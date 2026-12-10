@@ -1,0 +1,8 @@
+bin/
+obj/
+dist/
+Environment.props
+assets_raw/
+icon_raw.jpg
+*.user
+.vs/

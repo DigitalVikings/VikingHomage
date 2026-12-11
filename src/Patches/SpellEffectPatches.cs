@@ -2,10 +2,12 @@ using System.Collections.Generic;
 using System.Reflection;
 using HarmonyLib;
 using UnityEngine;
-using VikingHomage.Config;
+using VikingHomage.Configuration;
 using VikingHomage.Core;
 using VikingHomage.Spells;
 using VikingLib.Combat;
+using VikingLib.Equipment;
+using VikingLib.Prefabs;
 
 namespace VikingHomage.Patches
 {
@@ -43,6 +45,11 @@ namespace VikingHomage.Patches
 
             DamagePipeline.RegisterAttackerModifier(40, ApplyFlamebladeDamage);
             DamagePipeline.RegisterPostHitProc(50, HandleSpellProcsAndBreaks);
+            PrefabModifierRegistry.OnObjectDBReady += HomageStatusEffects.RegisterAll;
+            if (ObjectDB.instance != null && ObjectDB.instance.m_items != null && ObjectDB.instance.m_items.Count > 0)
+            {
+                HomageStatusEffects.RegisterAll(ObjectDB.instance);
+            }
         }
 
         private static void ApplyFlamebladeDamage(DamageContext ctx)
@@ -54,13 +61,9 @@ namespace VikingHomage.Patches
             if (!attacker.GetSEMan().HaveStatusEffect(HomageStatusEffects.FlamebladeHash)) return;
 
             ItemDrop.ItemData? weapon = attacker.GetCurrentWeapon();
-            if (weapon?.m_shared == null) return;
-            Skills.SkillType skill = weapon.m_shared.m_skillType;
-            if (skill == Skills.SkillType.Unarmed ||
-                skill == Skills.SkillType.Bows ||
-                skill == Skills.SkillType.Crossbows ||
-                skill == Skills.SkillType.ElementalMagic ||
-                skill == Skills.SkillType.BloodMagic)
+            if (!EquipmentRegistry.Is<MeleeWeaponArchetype>(weapon) ||
+                EquipmentRegistry.IsFamily(weapon, EquipmentIds.Unarmed) ||
+                EquipmentRegistry.IsFamily(weapon, EquipmentIds.FistWeapon))
             {
                 return;
             }
@@ -576,20 +579,6 @@ namespace VikingHomage.Patches
             SpellVfxManager.PlayKinshipFeed(__instance.transform.position + Vector3.up * 0.8f);
             __result = true;
             return false;
-        }
-
-        [HarmonyPatch(typeof(ObjectDB), "Awake")]
-        [HarmonyPostfix]
-        private static void ObjectDB_Awake_Postfix(ObjectDB __instance)
-        {
-            HomageStatusEffects.RegisterAll(__instance);
-        }
-
-        [HarmonyPatch(typeof(ObjectDB), nameof(ObjectDB.CopyOtherDB))]
-        [HarmonyPostfix]
-        private static void ObjectDB_CopyOtherDB_Postfix(ObjectDB __instance)
-        {
-            HomageStatusEffects.RegisterAll(__instance);
         }
 
         [HarmonyPatch(typeof(BaseAI), nameof(BaseAI.CanSeeTarget), typeof(Transform), typeof(Vector3), typeof(float), typeof(float), typeof(bool), typeof(bool), typeof(Character))]

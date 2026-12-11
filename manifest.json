@@ -1,11 +1,11 @@
 {
     "name": "VikingHomage",
-    "version_number": "0.1.0",
+    "version_number": "0.1.1",
     "website_url": "https://github.com/DigitalVikings/VikingHomage",
     "description": "Sacrifice offerings at fires on the Blot Wheel to earn favor with five Norse deities and cast 27 unlockable spells.",
     "dependencies": [
         "denikson-BepInExPack_Valheim-5.4.2202",
         "ValheimModding-Jotunn-2.20.1",
-        "DigitalVikings-VikingLib-0.4.0"
+        "DigitalVikings-VikingLib-0.5.0"
     ]
 }

@@ -1,8 +1,9 @@
 using System;
 using BepInEx.Configuration;
 using UnityEngine;
+using VikingLib.Configuration;
 
-namespace VikingHomage.Config
+namespace VikingHomage.Configuration
 {
     /// <summary>
     /// Server-authoritative BepInEx configuration for VikingHomage.
@@ -173,14 +174,7 @@ namespace VikingHomage.Config
             AcceptableValueBase? acceptableValues = null,
             bool isAdminOnly = false)
         {
-            var tags = new VikingLib.Configuration.ConfigurationManagerAttributes
-            {
-                Order = order,
-                Category = section,
-                IsAdminOnly = isAdminOnly
-            };
-            var desc = new ConfigDescription(description, acceptableValues, tags);
-            return config.Bind(section, key, defaultValue, desc);
+            return ConfigHelper.Bind(config, section, key, defaultValue, description, order, acceptableValues, isAdminOnly);
         }
     }
 }

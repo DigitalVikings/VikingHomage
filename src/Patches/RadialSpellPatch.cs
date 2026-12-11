@@ -4,7 +4,7 @@ using HarmonyLib;
 using UnityEngine;
 using UnityEngine.UI;
 using Valheim.UI;
-using VikingHomage.Config;
+using VikingHomage.Configuration;
 using VikingHomage.Core;
 using VikingHomage.Spells;
 using VikingHomage.UI;

@@ -2,6 +2,12 @@
 
 All notable changes to **VikingHomage** will be documented in this file.
 
+## [0.1.1] - 2026-12-11
+
+### Changed
+- **VikingLib 0.5.0 Alignment**: Updated configuration handling, spell visual effects, and Homage tab integration to align with `VikingLib` v0.5.0.
+- **UI & Stability Polish**: Refined BlÃ³t Wheel sprite loading and server-synced configuration behavior.
+
 ## [0.1.0] - 2026-12-10
 
 ### Added

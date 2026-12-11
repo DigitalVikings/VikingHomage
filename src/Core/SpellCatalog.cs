@@ -177,7 +177,7 @@ namespace VikingHomage.Core
                     }
                     catch (Exception ex)
                     {
-                        Plugin.Log.LogWarning($"[SpellCatalog] Could not write default DivineSpells.yml: {ex.Message}");
+                        VikingHomagePlugin.Log.LogWarning($"[SpellCatalog] Could not write default DivineSpells.yml: {ex.Message}");
                     }
                 }
             }

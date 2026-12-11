@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-using VikingHomage.Config;
+using VikingHomage.Configuration;
 using VikingHomage.Core;
 using VikingLib.UI.Hub;
 using VikingLib.UI.Hub.Core;

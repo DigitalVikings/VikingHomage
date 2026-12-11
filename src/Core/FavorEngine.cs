@@ -1,7 +1,7 @@
 using System;
 using System.Globalization;
 using UnityEngine;
-using VikingHomage.Config;
+using VikingHomage.Configuration;
 
 namespace VikingHomage.Core
 {

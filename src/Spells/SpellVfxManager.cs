@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using VikingLib.Equipment;
 using UnityEngine.PostProcessing;
 using UnityEngine.Rendering;
 using VikingLib.UI.Hub;
@@ -1312,14 +1313,12 @@ namespace VikingHomage.Spells
             if (active && player != null && !player.IsDead())
             {
                 ItemDrop.ItemData? weapon = player.GetCurrentWeapon();
-                if (weapon?.m_shared != null &&
-                    (weapon.m_shared.m_skillType == Skills.SkillType.Bows ||
-                     weapon.m_shared.m_skillType == Skills.SkillType.Crossbows))
+                if (EquipmentRegistry.Is<RangedWeaponArchetype>(weapon))
                 {
                     VisEquipment? vis = player.GetComponent<VisEquipment>();
                     if (vis != null)
                     {
-                        bowObj = weapon.m_shared.m_skillType == Skills.SkillType.Bows
+                        bowObj = EquipmentRegistry.IsFamily(weapon, EquipmentIds.Bow)
                             ? LeftItemInstanceField?.GetValue(vis) as GameObject
                             : RightItemInstanceField?.GetValue(vis) as GameObject;
                     }
@@ -1722,21 +1721,9 @@ namespace VikingHomage.Spells
         private static bool IsMeleeWeaponEquipped(Player player)
         {
             ItemDrop.ItemData? weapon = player.GetCurrentWeapon();
-            if (weapon?.m_shared == null) return false;
-            ItemDrop.ItemData.ItemType itemType = weapon.m_shared.m_itemType;
-            if (itemType != ItemDrop.ItemData.ItemType.OneHandedWeapon &&
-                itemType != ItemDrop.ItemData.ItemType.TwoHandedWeapon &&
-                itemType != ItemDrop.ItemData.ItemType.TwoHandedWeaponLeft)
-            {
-                return false;
-            }
-            Skills.SkillType skill = weapon.m_shared.m_skillType;
-            return skill != Skills.SkillType.None &&
-                   skill != Skills.SkillType.Unarmed &&
-                   skill != Skills.SkillType.Bows &&
-                   skill != Skills.SkillType.Crossbows &&
-                   skill != Skills.SkillType.ElementalMagic &&
-                   skill != Skills.SkillType.BloodMagic;
+            return EquipmentRegistry.Is<MeleeWeaponArchetype>(weapon) &&
+                   !EquipmentRegistry.IsFamily(weapon, EquipmentIds.Unarmed) &&
+                   !EquipmentRegistry.IsFamily(weapon, EquipmentIds.FistWeapon);
         }
 
         public static void UpdateSanctuaryVfx(Player? player, bool active)

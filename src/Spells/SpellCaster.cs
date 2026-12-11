@@ -980,7 +980,7 @@ namespace VikingHomage.Spells
                 return;
             }
 
-            if (VikingHomage.Config.ModConfig.EnableBlessingCap.Value)
+            if (VikingHomage.Configuration.ModConfig.EnableBlessingCap.Value)
             {
                 int maxCap = GetMaxActiveBlessings(player);
                 while (_activeBlessingOrder.Count >= maxCap)
@@ -1075,7 +1075,7 @@ namespace VikingHomage.Spells
                     m_topic = "The Gods Take Notice",
                     m_label = "Divine Homage",
                     m_isMunin = false,
-                    m_text = $"Eikthyr's fall has drawn the eyes of Odin, Thor, Tyr, Heimdall, and Freya.\n\nApproach any fire and press [{VikingHomage.Config.ModConfig.SpellRadialHotkey.Value}] to offer tribute on the Blót Wheel. Once a deity's favor reaches {FavorEngine.GetMinFavorToCast():F0}, press [{VikingHomage.Config.ModConfig.SpellRadialHotkey.Value}] elsewhere to invoke their blessings, or check the Homage tab in VikingHub."
+                    m_text = $"Eikthyr's fall has drawn the eyes of Odin, Thor, Tyr, Heimdall, and Freya.\n\nApproach any fire and press [{VikingHomage.Configuration.ModConfig.SpellRadialHotkey.Value}] to offer tribute on the Blót Wheel. Once a deity's favor reaches {FavorEngine.GetMinFavorToCast():F0}, press [{VikingHomage.Configuration.ModConfig.SpellRadialHotkey.Value}] elsewhere to invoke their blessings, or check the Homage tab in VikingHub."
                 });
             }
 

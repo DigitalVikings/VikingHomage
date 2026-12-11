@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Rendering;
-using VikingHomage.Config;
+using VikingHomage.Configuration;
 using VikingHomage.Core;
 using VikingHomage.UI;
 using VikingLib.Stats;

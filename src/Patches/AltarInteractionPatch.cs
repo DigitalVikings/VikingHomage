@@ -1,7 +1,7 @@
 using System;
 using HarmonyLib;
 using UnityEngine;
-using VikingHomage.Config;
+using VikingHomage.Configuration;
 using VikingHomage.UI;
 using VikingLib.UI.Hub;
 

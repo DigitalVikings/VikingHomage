@@ -6,7 +6,7 @@ using System.IO;
 using Jotunn.Entities;
 using Jotunn.Managers;
 using Jotunn.Utils;
-using VikingHomage.Config;
+using VikingHomage.Configuration;
 
 namespace VikingHomage.Core
 {
@@ -50,7 +50,7 @@ namespace VikingHomage.Core
                 }
                 catch (Exception ex)
                 {
-                    Plugin.Log.LogWarning($"[OfferingDatabase] Could not write default DivineOfferings.yml: {ex.Message}");
+                    VikingHomagePlugin.Log.LogWarning($"[OfferingDatabase] Could not write default DivineOfferings.yml: {ex.Message}");
                 }
             }
 
@@ -143,7 +143,7 @@ namespace VikingHomage.Core
                 ParseYaml(_rawYaml);
                 if (ModConfig.EnableDebugLogging.Value)
                 {
-                    Plugin.Log.LogInfo($"[OfferingDatabase] Synced {Entries.Count} offerings from server.");
+                    VikingHomagePlugin.Log.LogInfo($"[OfferingDatabase] Synced {Entries.Count} offerings from server.");
                 }
             }
             yield break;

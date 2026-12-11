@@ -4,7 +4,7 @@ using BepInEx;
 using BepInEx.Logging;
 using HarmonyLib;
 using UnityEngine;
-using VikingHomage.Config;
+using VikingHomage.Configuration;
 using VikingHomage.Core;
 using VikingHomage.Patches;
 using VikingHomage.Spells;
@@ -16,11 +16,11 @@ namespace VikingHomage
     [BepInPlugin(ModGuid, ModName, ModVersion)]
     [BepInDependency("com.digitalvikings.vikinglib")]
     [BepInDependency(Jotunn.Main.ModGuid)]
-    public sealed class Plugin : BaseUnityPlugin
+    public sealed class VikingHomagePlugin : BaseUnityPlugin
     {
         public const string ModGuid = "com.digitalvikings.vikinghomage";
         public const string ModName = "VikingHomage";
-        public const string ModVersion = "0.1.0";
+        public const string ModVersion = "0.1.1";
 
         public static ManualLogSource Log { get; private set; } = null!;
 
